@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+work/
+# входные PDF (статьи и материалы работы) — не публикуем
+/1.pdf
+/2.pdf
+/3.pdf
+/4.pdf
+/ВКР_Беднарек_АС_BestPDF.pdf
+deck.pdf
+*.pdf
+!Расчёт_клеевых_соединений.pptx
